@@ -1,0 +1,11 @@
+{
+  "name": "3d-graphics",
+  "version": "1.0.0",
+  "description": "3D graphics visualization with cube and penguin models",
+  "scripts": {
+    "dev": "python3 -m http.server 8000"
+  },
+  "keywords": ["3d", "graphics"],
+  "author": "",
+  "license": "ISC"
+}
