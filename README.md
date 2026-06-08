@@ -222,23 +222,8 @@ import { vs, faces } from "./myshape.js";
 - No hidden surface removal (all edges are drawn)
 - No lighting or shading (wireframe only)
 
-## Future Enhancements
-
-- [ ] Add hidden surface removal (backface culling)
-- [ ] Implement lighting and shading
-- [ ] Add mouse controls for rotation
-- [ ] Add texture mapping
-- [ ] Implement depth sorting for better visual rendering
-- [ ] Add more complex models from OBJ files
-
 ## Credits
 
 - Penguin model sourced from [Max Kawula's Penguin OBJ](https://github.com/Max-Kawula/penger-obj)
 
-## License
 
-This project is open source and available under the MIT License.
-
-## Author
-
-Created as a JavaScript 3D graphics learning project.
